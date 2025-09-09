@@ -1,0 +1,16 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Simple logging middleware for evaluation",
+  "main": "src/logger.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "logging",
+    "middleware",
+    "evaluation"
+  ],
+  "author": "Evaluation Candidate",
+  "license": "MIT"
+}
